@@ -1,0 +1,5 @@
+,Annualized_Return_Pct,Annualized_Volatility_Pct,Sharpe_Ratio,Maximum_Drawdown_Pct
+Equal-Weight Portfolio,42.803,30.741,1.197,-32.732
+Inverse-Volatility Portfolio,42.865,30.734,1.199,-32.596
+Sector-Balanced Portfolio,35.077,31.066,0.936,-33.117
+NIFTY 50,14.421,31.284,0.269,-38.44
